@@ -25,7 +25,7 @@ apt-get install -y --no-install-recommends ca-certificates curl unzip
 # renovate: datasource=github-releases depName=ktlint/ktlint
 KTLINT_VERSION=1.8.0
 # renovate: datasource=github-releases depName=JetBrains/kotlin
-KOTLIN_VERSION=v2.4.20
+KOTLIN_VERSION=v2.4.21
 
 install_dir="$(mktemp -d)"
 trap 'rm -rf "$install_dir"' EXIT
