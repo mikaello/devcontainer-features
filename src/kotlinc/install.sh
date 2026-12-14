@@ -23,7 +23,7 @@ apt-get update -y
 apt-get install -y --no-install-recommends ca-certificates curl unzip
 
 # renovate: datasource=github-releases depName=ktlint/ktlint
-KTLINT_VERSION=1.8.0
+KTLINT_VERSION=2.0.0
 # renovate: datasource=github-releases depName=JetBrains/kotlin
 KOTLIN_VERSION=v2.5.0
 
